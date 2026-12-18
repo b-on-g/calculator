@@ -5254,6 +5254,9 @@ var $;
         write(options) {
             throw new Error('Not implemented');
         }
+        stat() {
+            throw new Error('Not implemented');
+        }
         read() {
             throw new Error('Not implemented');
         }
