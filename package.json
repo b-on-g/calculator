@@ -1,6 +1,6 @@
 {
   "name": "bog_calculator_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221164508",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$bog_calculator_app",
     "$bog_calculator",
@@ -179,9 +183,5 @@
     "$mol_string",
     "$mol_hotkey",
     "$mol_hotkey2"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
