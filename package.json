@@ -1,6 +1,6 @@
 {
   "name": "bog_calculator_app",
-  "version": "0.0.20261229154129",
+  "version": "0.0.20261230145726",
   "exports": {
     "node": {
       "import": "./node.mjs",
